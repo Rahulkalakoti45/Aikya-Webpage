@@ -1,0 +1,8 @@
+# Netlify settings for addresses. Every page is pre-rendered to its own .html
+# file, and unknown addresses get dist/404.html with a real 404 status.
+
+# Old thank-you page from the previous site
+/thank-you.html    /    301
+
+# Send the www address to the main domain so Google sees one site, not two
+https://www.sriaikyadigitalprintinghub.com/*  https://sriaikyadigitalprintinghub.com/:splat  301!
